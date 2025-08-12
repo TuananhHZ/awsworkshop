@@ -12,10 +12,10 @@ pre : " <b> 1.3 </b> "
 ### Xem metrics real-time trên CloudWatch
 1. Truy cập **AWS Console** → **CloudWatch** → **Metrics**. 
 2. Chọn **Browse** → **RDS** → **Per-Database Metrics**.
-    ![RDS](/images/1.monitoring/1.3/1.3.8.png)
+    ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.8.png)
 
 3. Chọn **DBInstanceIdentifier** `monitoringdb-1`.
-    ![RDS](/images/1.monitoring/1.3/1.3.9.png)
+    ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.9.png)
 
 
 4. Tick các metrics quan trọng:
@@ -23,7 +23,7 @@ pre : " <b> 1.3 </b> "
 - **FreeableMemory**
 - **ReadIOPS, WriteIOPS**
 - **DatabaseConnections**
-    ![RDS](/images/1.monitoring/1.3/1.3.10.png)
+    ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.10.png)
 
 5. Nhấn **Add to dashboard** nếu muốn hiển thị trực tiếp trên dashboard.
-    ![RDS](/images/1.monitoring/1.3/1.3.11.png)
+    ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.11.png)

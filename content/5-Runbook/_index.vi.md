@@ -12,7 +12,7 @@ pre : " <b> 5. </b> "
 Cung cấp quy trình từng bước để giám sát, phát hiện, và xử lý sự cố cơ sở dữ liệu một cách tự động, giúp giảm thiểu thời gian gián đoạn và nâng cao hiệu suất hệ thống.
    ![RDS](https://github.com/TuananhHZ/Aws_Whorkshop.git5.runbook/5.1/5.1.4.png)
 
-   ![RDS](https://github.com/TuananhHZ/Aws_Whorkshop.git/images/5.runbook/5.1/5.1.5.png)
+   ![RDS](https://github.com/TuananhHZ/Aws_Whorkshop.git/awsworkshop/images/5.runbook/5.1/5.1.5.png)
 
 ## 2. Phạm vi
 Runbook này áp dụng cho:

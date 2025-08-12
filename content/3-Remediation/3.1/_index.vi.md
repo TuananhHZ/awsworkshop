@@ -17,8 +17,8 @@ Tạo một Lambda function tự động reboot RDS khi cần.
 
 #### **Mở Lambda**
 - Vào **AWS Management Console** → tìm **Lambda** → **Create function**.
-    ![RDS](/images/3.remediation/3.1/3.1.1.png)
-    ![RDS](/images/3.remediation/3.1/3.1.2.png)
+    ![RDS](/awsworkshop/images/3.remediation/3.1/3.1.1.png)
+    ![RDS](/awsworkshop/images/3.remediation/3.1/3.1.2.png)
 
 ---
 
@@ -28,14 +28,14 @@ Tạo một Lambda function tự động reboot RDS khi cần.
 3. **Runtime**: `Python 3.12`.  
 4. **Permissions**:  
    - Chọn **Create a new role with basic Lambda permissions**. 
-   ![RDS](/images/3.remediation/3.1/3.1.3.png) 
+   ![RDS](/awsworkshop/images/3.remediation/3.1/3.1.3.png) 
 
 > **Lưu ý**: Sau khi tạo xong, vào **IAM → Roles** để **thêm quyền** `AmazonRDSFullAccess` cho role này (để Lambda có thể reboot RDS)
 
-   ![RDS](/images/3.remediation/3.1/3.1.4.png)
-   ![RDS](/images/3.remediation/3.1/3.1.5.png)
-   ![RDS](/images/3.remediation/3.1/3.1.6.png)
-   ![RDS](/images/3.remediation/3.1/3.1.7.png)
+   ![RDS](/awsworkshop/images/3.remediation/3.1/3.1.4.png)
+   ![RDS](/awsworkshop/images/3.remediation/3.1/3.1.5.png)
+   ![RDS](/awsworkshop/images/3.remediation/3.1/3.1.6.png)
+   ![RDS](/awsworkshop/images/3.remediation/3.1/3.1.7.png)
 
 #### **Dán code xử lý**
 Trong phần **Code editor** của Lambda, dán nội dung sau:
@@ -47,12 +47,12 @@ def lambda_handler(event, context):
     rds.reboot_db_instance(DBInstanceIdentifier='monitoringdb')
     return "Database rebooted"
 ```
-   ![RDS](/images/3.remediation/3.1/3.1.8.png)
-   ![RDS](/images/3.remediation/3.1/3.1.9.png)
+   ![RDS](/awsworkshop/images/3.remediation/3.1/3.1.8.png)
+   ![RDS](/awsworkshop/images/3.remediation/3.1/3.1.9.png)
 
 4. Deploy & Test
 - Nhấn Deploy để lưu code.
 - Có thể Test thử bằng cách tạo event giả để chắc chắn Lambda chạy OK.
-   ![RDS](/images/3.remediation/3.1/3.1.10.png)
-   ![RDS](/images/3.remediation/3.1/3.1.11.png)
-   ![RDS](/images/3.remediation/3.1/3.1.12.png)
+   ![RDS](/awsworkshop/images/3.remediation/3.1/3.1.10.png)
+   ![RDS](/awsworkshop/images/3.remediation/3.1/3.1.11.png)
+   ![RDS](/awsworkshop/images/3.remediation/3.1/3.1.12.png)

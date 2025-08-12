@@ -12,19 +12,19 @@ pre : " <b> 1.3 </b> "
 ### View real-time metrics on CloudWatch
 1. Go to **AWS Console** → **CloudWatch** → **Metrics**. 
 2. Select **Browse** → **RDS** → **Per-Database Metrics**.
-    ![RDS](/images/1.monitoring/1.3/1.3.8.png)
+    ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.8.png)
 
 3. Select **DBInstanceIdentifier** `monitoringdb-1`.
-    ![RDS](/images/1.monitoring/1.3/1.3.9.png)
+    ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.9.png)
 
 4. Check the important metrics:
 - **CPUUtilization**
 - **FreeableMemory**
 - **ReadIOPS, WriteIOPS**
 - **DatabaseConnections**
-    ![RDS](/images/1.monitoring/1.3/1.3.10.png)
+    ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.10.png)
 
 5. Click **Add to dashboard** if you want to display it directly on the dashboard.
-    ![RDS](/images/1.monitoring/1.3/1.3.11.png)
+    ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.11.png)
 
 

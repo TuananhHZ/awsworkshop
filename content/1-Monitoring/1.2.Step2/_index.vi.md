@@ -17,28 +17,28 @@ pre : " <b> 1.2 </b> "
 - **Save / Apply changes** → có thể cần **Reboot** nếu thay đổi parameter yêu cầu khởi động lại.  
   
 - **Với MySQL**: cần bật `slow_query_log = 1` và thiết lập `long_query_time` trong **DB parameter group** để log truy vấn chậm được xuất ra.  
-  ![RDS](/images/1.monitoring/1.2/1.2.1.png)
-  ![RDS](/images/1.monitoring/1.2/1.2.2.png)
-  ![RDS](/images/1.monitoring/1.2/1.2.3.png)
-  ![RDS](/images/1.monitoring/1.2/1.2.4.png)
+  ![RDS](/awsworkshop/images/1.monitoring/1.2/1.2.1.png)
+  ![RDS](/awsworkshop/images/1.monitoring/1.2/1.2.2.png)
+  ![RDS](/awsworkshop/images/1.monitoring/1.2/1.2.3.png)
+  ![RDS](/awsworkshop/images/1.monitoring/1.2/1.2.4.png)
 
 
 ---
 
 ### 2. Vào CloudWatch để xem Log groups
 - **AWS Console** → **CloudWatch** → **Logs** → **Log groups**.  
-    ![RDS](/images/1.monitoring/1.3/1.3.1.png)
+    ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.1.png)
 
 
 ### 3. Tạo Metric Filter từ Logs
 
 1. Trong **CloudWatch** → **Logs**, chọn log group 
 2. Nhấn **Create metric filter**.  
-    ![RDS](/images/1.monitoring/1.3/1.3.2.png)
+    ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.2.png)
 
 
 3. Nhập **Filter pattern**:  `ERROR` → Next
-    ![RDS](/images/1.monitoring/1.3/1.3.3.png)
+    ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.3.png)
 
 ### 4. Cấu hình:
 
@@ -50,11 +50,11 @@ pre : " <b> 1.2 </b> "
 
 - Tạo metric filter, sau đó tạo **Alarm** cho metric `RDSLogs / ErrorCount`
 - Nhấn **Next**:
-    ![RDS](/images/1.monitoring/1.3/1.3.4.png)
+    ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.4.png)
 - Nhấn **Create metric filter**: 
-    ![RDS](/images/1.monitoring/1.3/1.3.5.png)
+    ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.5.png)
 - Ta được như sau: 
-    ![RDS](/images/1.monitoring/1.3/1.3.6.png)
+    ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.6.png)
 
 ### 5. Truy vấn nhanh lỗi
 **Các bước thực hiện**:
@@ -69,4 +69,4 @@ fields @timestamp, @message
 | limit 50
 ```
 3. Run query:
-    ![RDS](/images/1.monitoring/1.3/1.3.7.png)
+    ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.7.png)

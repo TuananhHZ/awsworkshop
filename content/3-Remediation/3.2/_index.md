@@ -12,14 +12,14 @@ pre : " <b> 3.2. </b> "
 
 ### 1. Open EventBridge
 - Go to **AWS Management Console** → search for **EventBridge** → **Rules** → **Create rule**.
-    ![RDS](/images/3.remediation/3.2/3.2.1.png)
-    ![RDS](/images/3.remediation/3.2/3.2.2.png)
+    ![RDS](/awsworkshop/images/3.remediation/3.2/3.2.1.png)
+    ![RDS](/awsworkshop/images/3.remediation/3.2/3.2.2.png)
 ---
 
 ### 2. Rule information
 - **Name**: `auto-reboot-on-highcpu-2` (or any name you want).
 - **Event bus**: `default`.
-    ![RDS](/images/3.remediation/3.2/3.2.3.png)
+    ![RDS](/awsworkshop/images/3.remediation/3.2/3.2.3.png)
 ---
 
 ### 3. Select Event Source
@@ -27,7 +27,7 @@ pre : " <b> 3.2. </b> "
 - **Event source**: `AWS services`.
 - **Service name**: `CloudWatch`.
 - **Event type**: `CloudWatch Alarm State Change`.
-    ![RDS](/images/3.remediation/3.2/3.2.5.png)
+    ![RDS](/awsworkshop/images/3.remediation/3.2/3.2.5.png)
 ---
 
 ### 4. Filter the alarm to capture
@@ -45,17 +45,17 @@ In the **pattern** section, select the following condition:
   }
 }
 ```
-   ![RDS](/images/3.remediation/3.2/3.2.6.png)
+   ![RDS](/awsworkshop/images/3.remediation/3.2/3.2.6.png)
 
 ## 5. Select Target
 - **Target type**: `Lambda function`
 - Select the **Lambda function** you just created (`rds-auto-reboot`)
-    ![RDS](/images/3.remediation/3.2/3.2.7.png)
-    ![RDS](/images/3.remediation/3.2/3.2.8.png)
+    ![RDS](/awsworkshop/images/3.remediation/3.2/3.2.7.png)
+    ![RDS](/awsworkshop/images/3.remediation/3.2/3.2.8.png)
 
 ## 6. Create Rule
 - Click **Create** to complete.
-    ![RDS](/images/3.remediation/3.2/3.2.9.png)
+    ![RDS](/awsworkshop/images/3.remediation/3.2/3.2.9.png)
 
 ## 7. Result
 - When the **alarm** is triggered, the **Lambda** will automatically **reboot the DB**.

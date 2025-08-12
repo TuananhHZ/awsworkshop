@@ -18,7 +18,7 @@ pre : " <b> 2.2 </b> "
 - Open **AWS Console** → **CloudWatch** → **Logs** → **Log groups**.
 - Locate the RDS log group.
 - Click on the log group.  
-  ![RDS](/images/1.monitoring/1.3/1.3.1.png)
+  ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.1.png)
 
 ---
 
@@ -27,8 +27,8 @@ pre : " <b> 2.2 </b> "
 2. In **Filter pattern**, enter:
 3. Click **Test pattern** to ensure it correctly filters logs containing `ERROR`.
 4. Click **Next**.  
-   ![RDS](/images/1.monitoring/1.3/1.3.2.png)  
-   ![RDS](/images/1.monitoring/1.3/1.3.3.png)
+   ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.2.png)  
+   ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.3.png)
 
 ---
 
@@ -37,22 +37,22 @@ pre : " <b> 2.2 </b> "
 - **Metric namespace:** `RDSLogs` (customizable).
 - **Metric value:** `1`
 - Click **Create filter**.  
-  ![RDS](/images/1.monitoring/1.3/1.3.4.png)  
-  ![RDS](/images/1.monitoring/1.3/1.3.5.png)  
-  ![RDS](/images/1.monitoring/1.3/1.3.6.png)
+  ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.4.png)  
+  ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.5.png)  
+  ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.6.png)
 
 ---
 
 ### 4. Create an Alarm for the Metric
 1. Once the metric filter is created, click **Create alarm**.  
-   ![RDS](/images/2.alerting/2.2/2.2.1.png)
+   ![RDS](/awsworkshop/images/2.alerting/2.2/2.2.1.png)
 
 2. **Condition:** `ErrorCount > 1` within **5 minutes**.  
-   ![RDS](/images/2.alerting/2.2/2.2.2.png)
+   ![RDS](/awsworkshop/images/2.alerting/2.2/2.2.2.png)
 
 3. **Actions:** Send a notification via **SNS** (can use the same email topic from *Step 5*).  
-   ![RDS](/images/2.alerting/2.2/2.2.3.png)  
-   ![RDS](/images/2.alerting/2.2/2.2.4.png)  
-   ![RDS](/images/2.alerting/2.2/2.2.5.png)
+   ![RDS](/awsworkshop/images/2.alerting/2.2/2.2.3.png)  
+   ![RDS](/awsworkshop/images/2.alerting/2.2/2.2.4.png)  
+   ![RDS](/awsworkshop/images/2.alerting/2.2/2.2.5.png)
 
 ---

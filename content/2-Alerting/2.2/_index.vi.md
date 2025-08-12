@@ -18,7 +18,7 @@ pre : " <b> 2.2 </b> "
 - Mở **AWS Console** → **CloudWatch** → **Logs** → **Log groups**.
 - Tìm log group của RDS
 - Nhấp vào log group.
-   ![RDS](/images/1.monitoring/1.3/1.3.1.png)
+   ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.1.png)
    
 ---
 
@@ -27,8 +27,8 @@ pre : " <b> 2.2 </b> "
 2. Trong **Filter pattern**, nhập:
 3. Chọn **Test pattern** để đảm bảo lọc đúng log chứa `ERROR`.
 4. Nhấn **Next**.
-   ![RDS](/images/1.monitoring/1.3/1.3.2.png)
-   ![RDS](/images/1.monitoring/1.3/1.3.3.png)
+   ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.2.png)
+   ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.3.png)
 
 ---
 
@@ -37,22 +37,22 @@ pre : " <b> 2.2 </b> "
 - **Metric namespace:** `RDSLogs` (có thể tùy chỉnh).
 - **Metric value:** `1`
 - Nhấn **Create filter**.
-   ![RDS](/images/1.monitoring/1.3/1.3.4.png)
-   ![RDS](/images/1.monitoring/1.3/1.3.5.png)
-   ![RDS](/images/1.monitoring/1.3/1.3.6.png)
+   ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.4.png)
+   ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.5.png)
+   ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.6.png)
 ---
 
 ### 4. Tạo Alarm cho Metric
 1. Sau khi metric filter được tạo, chọn **Create alarm**.
-   ![RDS](/images/2.alerting/2.2/2.2.1.png)
+   ![RDS](/awsworkshop/images/2.alerting/2.2/2.2.1.png)
 
 2. **Điều kiện:** `ErrorCount > 1` trong **5 minutes**.
-   ![RDS](/images/2.alerting/2.2/2.2.2.png)
+   ![RDS](/awsworkshop/images/2.alerting/2.2/2.2.2.png)
 
 3. **Actions:** Gửi thông báo qua **SNS** (có thể dùng chung topic email ở *Bước 5*).
-   ![RDS](/images/2.alerting/2.2/2.2.3.png)
-   ![RDS](/images/2.alerting/2.2/2.2.4.png)
-   ![RDS](/images/2.alerting/2.2/2.2.5.png)
+   ![RDS](/awsworkshop/images/2.alerting/2.2/2.2.3.png)
+   ![RDS](/awsworkshop/images/2.alerting/2.2/2.2.4.png)
+   ![RDS](/awsworkshop/images/2.alerting/2.2/2.2.5.png)
    
 
 ---

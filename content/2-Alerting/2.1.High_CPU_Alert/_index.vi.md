@@ -16,24 +16,24 @@ pre : " <b> 2.1 </b> "
 
 ### 1. Mở CloudWatch
 1. Trong **AWS Console**, tìm **CloudWatch**.  
-   ![RDS](/images/1.monitoring/1.3/1.3.1.png)
+   ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.1.png)
 2. Ở menu bên trái, chọn **Alarms** → **Create alarm**.  
-   ![RDS](/images/2.alerting/2.1/2.1.1.png)
+   ![RDS](/awsworkshop/images/2.alerting/2.1/2.1.1.png)
 
 ---
 
 ### 2. Chọn Metric
 1. Nhấn **Select metric**.  
-   ![RDS](/images/2.alerting/2.1/2.1.2.png)
+   ![RDS](/awsworkshop/images/2.alerting/2.1/2.1.2.png)
 
 2. Điều hướng đến **RDS** → **Per-Database Metrics**.  
-   ![RDS](/images/2.alerting/2.1/2.1.3.png)
+   ![RDS](/awsworkshop/images/2.alerting/2.1/2.1.3.png)
   
 3. Chọn **DB instance** của bạn.  
-   ![RDS](/images/2.alerting/2.1/2.1.4.png)
+   ![RDS](/awsworkshop/images/2.alerting/2.1/2.1.4.png)
 
 4. Tìm và chọn **CPUUtilization** → nhấn **Select metric**.  
-   ![RDS](/images/2.alerting/2.1/2.1.5.png)
+   ![RDS](/awsworkshop/images/2.alerting/2.1/2.1.5.png)
 
 ---
 
@@ -44,7 +44,7 @@ pre : " <b> 2.1 </b> "
 - **Condition:** Greater than  
 - **Threshold value:** `80`  
 - **Evaluation period:** Chọn **for 5 consecutive periods** để yêu cầu CPU > 80% trong 5 phút liên tục.  
-  ![RDS](/images/2.alerting/2.1/2.1.6.png)
+  ![RDS](/awsworkshop/images/2.alerting/2.1/2.1.6.png)
 
 ---
 
@@ -53,17 +53,17 @@ pre : " <b> 2.1 </b> "
 2. Nếu chưa có topic, nhấn **Create new topic**:
    - **Name:** `rds-cpu-alert`
    - **Subscription:** Email → nhập email để nhận cảnh báo.  
-     ![RDS](/images/2.alerting/2.1/2.1.7.png)
+     ![RDS](/awsworkshop/images/2.alerting/2.1/2.1.7.png)
 
 3. AWS sẽ gửi email xác nhận → **nhấn vào link Confirm** để kích hoạt nhận cảnh báo.  
-   ![RDS](/images/2.alerting/2.1/2.1.8.png)
+   ![RDS](/awsworkshop/images/2.alerting/2.1/2.1.8.png)
 
 ---
 
 ### 5. Đặt tên & tạo Alarm
 1. **Name:** `RDS-High-CPU-Alarm`
 2. Nhấn **Review** → **Create alarm**.  
-   ![RDS](/images/2.alerting/2.1/2.1.9.png)  
-   ![RDS](/images/2.alerting/2.1/2.1.10.png)
+   ![RDS](/awsworkshop/images/2.alerting/2.1/2.1.9.png)  
+   ![RDS](/awsworkshop/images/2.alerting/2.1/2.1.10.png)
 
 ---

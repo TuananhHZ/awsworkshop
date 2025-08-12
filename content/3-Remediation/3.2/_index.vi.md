@@ -12,14 +12,14 @@ pre : " <b> 3.2. </b> "
 
 ### 1. Mở EventBridge
 - Vào **AWS Management Console** → tìm **EventBridge** → **Rules** → **Create rule**.
-    ![RDS](/images/3.remediation/3.2/3.2.1.png)
-    ![RDS](/images/3.remediation/3.2/3.2.2.png)
+    ![RDS](/awsworkshop/images/3.remediation/3.2/3.2.1.png)
+    ![RDS](/awsworkshop/images/3.remediation/3.2/3.2.2.png)
 ---
 
 ### 2. Thông tin rule
 - **Name**: `auto-reboot-on-highcpu-2` (hoặc tên bạn muốn).
 - **Event bus**: `default`.
-    ![RDS](/images/3.remediation/3.2/3.2.3.png)
+    ![RDS](/awsworkshop/images/3.remediation/3.2/3.2.3.png)
 ---
 
 ### 3. Chọn Event Source
@@ -27,7 +27,7 @@ pre : " <b> 3.2. </b> "
 - **Event source**: `AWS services`.
 - **Service name**: `CloudWatch`.
 - **Event type**: `CloudWatch Alarm State Change`.
-    ![RDS](/images/3.remediation/3.2/3.2.5.png)
+    ![RDS](/awsworkshop/images/3.remediation/3.2/3.2.5.png)
 ---
 
 ### 4. Filter alarm cần bắt
@@ -45,17 +45,17 @@ Trong phần **pattern**, chọn điều kiện sau:
   }
 }
 ```
-   ![RDS](/images/3.remediation/3.2/3.2.6.png)
+   ![RDS](/awsworkshop/images/3.remediation/3.2/3.2.6.png)
 
 5. Chọn target
 - **Target type**: `Lambda function`
 - Chọn **Lambda function** vừa tạo (`rds-auto-reboot`)
-    ![RDS](/images/3.remediation/3.2/3.2.7.png)
-    ![RDS](/images/3.remediation/3.2/3.2.8.png)
+    ![RDS](/awsworkshop/images/3.remediation/3.2/3.2.7.png)
+    ![RDS](/awsworkshop/images/3.remediation/3.2/3.2.8.png)
 
 6. Tạo rule
 - Nhấn **Create** để hoàn tất.
-    ![RDS](/images/3.remediation/3.2/3.2.9.png)
+    ![RDS](/awsworkshop/images/3.remediation/3.2/3.2.9.png)
 
 7. Kết quả
 - Khi **alarm** kích hoạt, **Lambda** sẽ tự động **reboot DB**.

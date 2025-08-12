@@ -13,7 +13,7 @@ In this lab, you'll learn the basics and practice of setting up and managing **D
 - Set up automated alerts for key database metrics.
 - Implement automated remediation actions when issues are detected. 
 
-![Monitoring](/images/Anh1.png) 
+![Monitoring](/awsworkshop/images/Anh1.png) 
 
 ### Content
  1. [Monitoring ](1-Monitoring/)

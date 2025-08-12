@@ -18,34 +18,34 @@ pre : " <b> 4.1 </b> "
 - Search for **CloudWatch** in the search bar and open it.  
 - In the left menu, select **Dashboards**.  
 - Click **Create dashboard**.  
-    ![RDS](/images/4.dashboard/4.1/4.1.1.png)
+    ![RDS](/awsworkshop/images/4.dashboard/4.1/4.1.1.png)
 
 ---
 
 #### 2. Name the Dashboard  
 - Enter a name, for example: `RDS-Monitoring-Dashboard`.  
 - Click **Create dashboard**.  
-    ![RDS](/images/4.dashboard/4.1/4.1.2.png)
+    ![RDS](/awsworkshop/images/4.dashboard/4.1/4.1.2.png)
 
 ---
 
 #### 3. Add Widgets  
 ##### **Widget 1: CPU Utilization**  
 - Select **Line** (or **Number** if you prefer a realtime number display).  
-    ![RDS](/images/4.dashboard/4.1/4.1.9.png)
+    ![RDS](/awsworkshop/images/4.dashboard/4.1/4.1.9.png)
 
 - Click **Next**.  
 - In **Browse**, select:  
   - `RDS → DB Instance → <database name>`  
-  ![RDS](/images/4.dashboard/4.1/4.1.4.png)  
-  ![RDS](/images/4.dashboard/4.1/4.1.5.png)  
+  ![RDS](/awsworkshop/images/4.dashboard/4.1/4.1.4.png)  
+  ![RDS](/awsworkshop/images/4.dashboard/4.1/4.1.5.png)  
 
   - **Metric**: `CPUUtilization`  
-  ![RDS](/images/4.dashboard/4.1/4.1.6.png)  
+  ![RDS](/awsworkshop/images/4.dashboard/4.1/4.1.6.png)  
 
 - Click **Create widget**.  
-  ![RDS](/images/4.dashboard/4.1/4.1.7.png)  
-  ![RDS](/images/4.dashboard/4.1/4.1.8.png)  
+  ![RDS](/awsworkshop/images/4.dashboard/4.1/4.1.7.png)  
+  ![RDS](/awsworkshop/images/4.dashboard/4.1/4.1.8.png)  
 
 + Repeat the same steps for the following **Metrics**:  
   - **Metric**: `FreeableMemory`  
@@ -54,4 +54,4 @@ pre : " <b> 4.1 </b> "
   - **Metric**: `DatabaseConnections`  
 
 + Arrange the **Metrics** appropriately:
-  ![RDS](/images/4.dashboard/4.1/4.1.13.png)
+  ![RDS](/awsworkshop/images/4.dashboard/4.1/4.1.13.png)

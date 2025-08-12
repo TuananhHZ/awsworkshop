@@ -12,7 +12,7 @@ Trong bài lab này, bạn sẽ học các kiến thức cơ bản và thực h�
 - Thiết lập cảnh báo tự động cho các chỉ số quan trọng của cơ sở dữ liệu.  
 - Thực hiện các hành động khắc phục tự động khi phát hiện sự cố.  
 
-![Giám sát CSDL](/images/Anh1.png) 
+![Giám sát CSDL](/awsworkshop/images/Anh1.png) 
 
 ### Nội dung
 1. [Giám sát](1-Monitoring/)

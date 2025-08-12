@@ -18,33 +18,33 @@ pre : " <b> 4.1 </b> "
 - Tìm **CloudWatch** trong thanh tìm kiếm và mở nó.  
 - Trong menu bên trái, chọn **Dashboards**.  
 - Nhấn **Create dashboard**.  
-    ![RDS](/images/4.dashboard/4.1/4.1.1.png)
+    ![RDS](/awsworkshop/images/4.dashboard/4.1/4.1.1.png)
 ---
 
 #### 2. Đặt tên Dashboard  
 - Nhập tên, ví dụ: `RDS-Monitoring-Dashboard`.  
 - Nhấn **Create dashboard**.  
-    ![RDS](/images/4.dashboard/4.1/4.1.2.png)
+    ![RDS](/awsworkshop/images/4.dashboard/4.1/4.1.2.png)
 
 ---
 
 #### 3. Thêm Widgets  
 ##### **Widget 1: CPU Utilization**  
 - Chọn **Line** (hoặc **Number** nếu muốn dạng số realtime).  
-    ![RDS](/images/4.dashboard/4.1/4.1.9.png)
+    ![RDS](/awsworkshop/images/4.dashboard/4.1/4.1.9.png)
 
 - Chọn **Next**.  
 - Trong **Browse**, chọn:  
   - `RDS → DB Instance → <tên database>`  
-  ![RDS](/images/4.dashboard/4.1/4.1.4.png)
-  ![RDS](/images/4.dashboard/4.1/4.1.5.png)
+  ![RDS](/awsworkshop/images/4.dashboard/4.1/4.1.4.png)
+  ![RDS](/awsworkshop/images/4.dashboard/4.1/4.1.5.png)
 
   - **Metric**: `CPUUtilization` 
-  ![RDS](/images/4.dashboard/4.1/4.1.6.png) 
+  ![RDS](/awsworkshop/images/4.dashboard/4.1/4.1.6.png) 
 
 - Nhấn **Create widget**.  
-  ![RDS](/images/4.dashboard/4.1/4.1.7.png)
-  ![RDS](/images/4.dashboard/4.1/4.1.8.png)
+  ![RDS](/awsworkshop/images/4.dashboard/4.1/4.1.7.png)
+  ![RDS](/awsworkshop/images/4.dashboard/4.1/4.1.8.png)
 
 + Các **Metric** tiếp theo thực hiện tương tự:
   - **Metric**: `FreeableMemory`  
@@ -52,4 +52,4 @@ pre : " <b> 4.1 </b> "
   - **Metric**: `WriteIOPS`  
   - **Metric**: `DatabaseConnections`  
 + Sắp xếp các **Metric** cho phù hợp:
-    ![RDS](/images/4.dashboard/4.1/4.1.13.png)
+    ![RDS](/awsworkshop/images/4.dashboard/4.1/4.1.13.png)

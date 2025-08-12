@@ -12,7 +12,7 @@ Il fournit :
 - GÃ©nÃ©ration automatique du menu avec le contenu multi-langue
 - Modification de la langue dans le navigateur
 
-![I18n menu](/en/cont/i18n/images/i18n-menu.gif)
+![I18n menu](/en/cont/i18n/awsworkshop/images/i18n-menu.gif)
 
 ## Configuration simple
 
@@ -75,4 +75,4 @@ Pour ce faire, ajouter le paramÃ¨tre `disableLanguageSwitchingButton=true` dan
   disableLanguageSwitchingButton = true
 ```
 
-![I18n menu](/en/cont/i18n/images/i18n-menu.gif)
+![I18n menu](/en/cont/i18n/awsworkshop/images/i18n-menu.gif)

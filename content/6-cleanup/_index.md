@@ -13,8 +13,8 @@ pre : " <b> 6. </b> "
 3. Tick all alarms created (e.g., `CPUUtilization`, `ReadIOPS`, `WriteIOPS`, `DatabaseConnections`).  
 4. Click **Actions** → **Delete**.  
 5. Confirm by selecting **Delete**.  
-    ![cleanup](/images/6.clean/6.1.1.png)  
-    ![cleanup](/images/6.clean/6.1.2.png)  
+    ![cleanup](/awsworkshop/images/6.clean/6.1.1.png)  
+    ![cleanup](/awsworkshop/images/6.clean/6.1.2.png)  
 
 > 📌 **Reason:** Keeping alarms will still incur CloudWatch monitoring charges.
 
@@ -25,8 +25,8 @@ pre : " <b> 6. </b> "
 2. Select the dashboard created (e.g., `RDS-Monitoring`).  
 3. Click **Actions** → **Delete dashboard**.  
 4. Confirm **Delete**.  
-    ![cleanup](/images/6.clean/6.1.3.png)  
-    ![cleanup](/images/6.clean/6.1.5.png)  
+    ![cleanup](/awsworkshop/images/6.clean/6.1.3.png)  
+    ![cleanup](/awsworkshop/images/6.clean/6.1.5.png)  
 
 > 📌 **Reason:** Dashboards don’t cost much, but cleaning them up keeps things organized.
 
@@ -43,8 +43,8 @@ pre : " <b> 6. </b> "
 5. Choose **Retain automated backups** or uncheck it if not needed.  
 6. Type `delete me` in the confirmation box.  
 7. Click **Delete**.  
-    ![cleanup](/images/6.clean/6.2.1.png)  
-    ![cleanup](/images/6.clean/6.2.2.png)  
+    ![cleanup](/awsworkshop/images/6.clean/6.2.1.png)  
+    ![cleanup](/awsworkshop/images/6.clean/6.2.2.png)  
 
 > 📌 **Note:** If you only want to pause it for later testing, choose **Stop** instead of **Delete**.
 
@@ -54,8 +54,8 @@ pre : " <b> 6. </b> "
 1. In **RDS**, go to **Snapshots**.  
 2. Tick the snapshot you don’t need.  
 3. Click **Actions** → **Delete snapshot** → **Delete**.  
-    ![cleanup](/images/6.clean/6.3.1.png)  
-    ![cleanup](/images/6.clean/6.3.2.png)  
+    ![cleanup](/awsworkshop/images/6.clean/6.3.1.png)  
+    ![cleanup](/awsworkshop/images/6.clean/6.3.2.png)  
 
 > 📌 **Reason:** Snapshots take up S3 storage space and incur monthly charges.
 
@@ -66,7 +66,7 @@ pre : " <b> 6. </b> "
 1. Go to **EC2** → **Security Groups**.  
 2. Select the security group created just for the workshop.  
 3. Click **Actions** → **Delete security group**.  
-    ![cleanup](/images/6.clean/6.4.1.png)  
+    ![cleanup](/awsworkshop/images/6.clean/6.4.1.png)  
 
 **Parameter Group**  
 1. Go to **RDS** → **Parameter groups**.  

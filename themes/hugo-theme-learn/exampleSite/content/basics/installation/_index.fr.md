@@ -48,7 +48,7 @@ DÃ©couvrez comment utiliser ce thÃ¨me Hugo et apprenez en les concepts
 
 s'affiche comme
 
-![Un chapitre](/en/basics/installation/images/chapter.png?classes=shadow&width=60pc)
+![Un chapitre](/en/basics/installation/awsworkshop/images/chapter.png?classes=shadow&width=60pc)
 
 **Hugo-theme-learn** fournit des archÃ©types pour crÃ©er des squelettes pour votre site. Commencez par crÃ©er votre premier chapitre avec la commande suivante:
 

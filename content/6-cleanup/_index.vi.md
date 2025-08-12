@@ -13,8 +13,8 @@ pre : " <b> 6. </b> "
 3. Tick chọn tất cả các cảnh báo đã tạo (ví dụ: `CPUUtilization`, `ReadIOPS`, `WriteIOPS`, `DatabaseConnections`).  
 4. Nhấn **Actions** → **Delete**.  
 5. Xác nhận bằng cách chọn **Delete**.  
-    ![cleanup](/images/6.clean/6.1.1.png)
-    ![cleanup](/images/6.clean/6.1.2.png)
+    ![cleanup](/awsworkshop/images/6.clean/6.1.1.png)
+    ![cleanup](/awsworkshop/images/6.clean/6.1.2.png)
 
 > 📌 **Lý do:** Nếu giữ alarm thì CloudWatch vẫn tính chi phí giám sát.
 
@@ -25,8 +25,8 @@ pre : " <b> 6. </b> "
 2. Chọn dashboard đã tạo (ví dụ: `RDS-Monitoring`).  
 3. Nhấn **Actions** → **Delete dashboard**.  
 4. Xác nhận **Delete**.  
-    ![cleanup](/images/6.clean/6.1.3.png)
-    ![cleanup](/images/6.clean/6.1.5.png)
+    ![cleanup](/awsworkshop/images/6.clean/6.1.3.png)
+    ![cleanup](/awsworkshop/images/6.clean/6.1.5.png)
 
 
 > 📌 **Lý do:** Dashboard không tốn nhiều chi phí nhưng nên dọn cho gọn.
@@ -44,8 +44,8 @@ pre : " <b> 6. </b> "
 5. Chọn **Retain automated backups** hoặc bỏ tick nếu không cần.  
 6. Gõ `delete me` vào ô xác nhận.  
 7. Nhấn **Delete**.  
-    ![cleanup](/images/6.clean/6.2.1.png)
-    ![cleanup](/images/6.clean/6.2.2.png)
+    ![cleanup](/awsworkshop/images/6.clean/6.2.1.png)
+    ![cleanup](/awsworkshop/images/6.clean/6.2.2.png)
 
 > 📌 **Lưu ý:** Nếu chỉ muốn tạm dừng để thử nghiệm sau, chọn **Stop** thay vì **Delete**.
 
@@ -55,8 +55,8 @@ pre : " <b> 6. </b> "
 1. Trong **RDS**, vào **Snapshots**.  
 2. Tick chọn snapshot không cần.  
 3. Nhấn **Actions** → **Delete snapshot** → **Delete**.  
-    ![cleanup](/images/6.clean/6.3.1.png)
-    ![cleanup](/images/6.clean/6.3.2.png)
+    ![cleanup](/awsworkshop/images/6.clean/6.3.1.png)
+    ![cleanup](/awsworkshop/images/6.clean/6.3.2.png)
 
 > 📌 **Lý do:** Snapshot chiếm dung lượng lưu trữ S3 và tính phí hàng tháng.
 
@@ -67,7 +67,7 @@ pre : " <b> 6. </b> "
 1. Vào **EC2** → **Security Groups**.  
 2. Chọn nhóm bảo mật chỉ dùng cho workshop.  
 3. Nhấn **Actions** → **Delete security group**.  
-     ![cleanup](/images/6.clean/6.4.1.png)
+     ![cleanup](/awsworkshop/images/6.clean/6.4.1.png)
 **Parameter Group**
 1. Vào **RDS** → **Parameter groups**.  
 2. Chọn parameter group đã tạo riêng.  

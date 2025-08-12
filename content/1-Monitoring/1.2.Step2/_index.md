@@ -17,25 +17,25 @@ pre : " <b> 1.2 </b> "
 - **Save / Apply changes** → may require **Reboot** if parameter changes need a restart.  
   
 - **For MySQL**: you must enable `slow_query_log = 1` and set `long_query_time` in the **DB parameter group** so that slow query logs are exported.  
-  ![RDS](/images/1.monitoring/1.2/1.2.1.png)  
-  ![RDS](/images/1.monitoring/1.2/1.2.2.png)  
-  ![RDS](t/images/1.monitoring/1.2/1.2.3.png)  
-  ![RDS]/images/1.monitoring/1.2/1.2.4.png)  
+  ![RDS](/awsworkshop/images/1.monitoring/1.2/1.2.1.png)  
+  ![RDS](/awsworkshop/images/1.monitoring/1.2/1.2.2.png)  
+  ![RDS](t/awsworkshop/images/1.monitoring/1.2/1.2.3.png)  
+  ![RDS]/awsworkshop/images/1.monitoring/1.2/1.2.4.png)  
 
 ---
 
 ### 2. View Log Groups in CloudWatch
 - **AWS Console** → **CloudWatch** → **Logs** → **Log groups**.  
-  ![RDS](t/images/1.monitoring/1.3/1.3.1.png)  
+  ![RDS](t/awsworkshop/images/1.monitoring/1.3/1.3.1.png)  
 
 ### 3. Create a Metric Filter from Logs
 
 1. In **CloudWatch** → **Logs**, select the log group  
 2. Click **Create metric filter**.  
-   ![RDS](/images/1.monitoring/1.3/1.3.2.png)  
+   ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.2.png)  
 
 3. Enter **Filter pattern**: `ERROR` → Next  
-   ![RDS](/images/1.monitoring/1.3/1.3.3.png)  
+   ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.3.png)  
 
 ### 4. Configure:
 
@@ -45,11 +45,11 @@ pre : " <b> 1.2 </b> "
 
 - Create the metric filter, then create an **Alarm** for the metric `RDSLogs / ErrorCount`  
 - Click **Next**:  
-    ![RDS](/images/1.monitoring/1.3/1.3.4.png)  
+    ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.4.png)  
 - Click **Create metric filter**:   
-    ![RDS](/images/1.monitoring/1.3/1.3.5.png)  
+    ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.5.png)  
 - You will get:   
-    ![RDS](/images/1.monitoring/1.3/1.3.6.png)  
+    ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.6.png)  
 
 ### 5. Quick Error Query
 **Steps to perform**:
@@ -63,4 +63,4 @@ fields @timestamp, @message
 | sort @timestamp desc
 | limit 50
 ```
-  ![RDS](/images/1.monitoring/1.3/1.3.7.png)
+  ![RDS](/awsworkshop/images/1.monitoring/1.3/1.3.7.png)

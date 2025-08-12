@@ -45,7 +45,7 @@ Le fichier `_index.md` est obligatoire dans chaque dossier, c'est en quelque sor
 Un **Chapitre** affiche une page vouÃ©e Ã  Ãªtre une introduction pour un ensemble de pages filles. Habituellement, il va seulement contenir un titre et un rÃ©sumÃ© de la section.
 Vous pouvez dÃ©finir n'importe quel contenu HTML comme prÃ©fixe de l'entrÃ©e du menu. Dans l'exemple ci-dessous, c'est juste un nombre mais vous pourriez utiliser une [icÃ´ne](https://fortawesome.github.io/Font-Awesome/).
 
-![Page Chapitre](/en/cont/pages/images/pages-chapter.png?width=50pc)
+![Page Chapitre](/en/cont/pages/awsworkshop/images/pages-chapter.png?width=50pc)
 
 ```markdown
 +++
@@ -66,7 +66,7 @@ Pour dire Ã  **Hugo-theme-learn** de considÃ©rer la page comme un chapitre, 
 
 Une page **DÃ©faut** est n'importe quelle autre page.
 
-![Page dÃ©faut](/en/cont/pages/images/pages-default.png?width=50pc)
+![Page dÃ©faut](/en/cont/pages/awsworkshop/images/pages-default.png?width=50pc)
 
     +++
     title = "Installation"
@@ -122,7 +122,7 @@ pre = "<i class='fab fa-github'></i> "
 +++
 ```
 
-![Titre avec icÃ´ne](/en/cont/pages/images/frontmatter-icon.png)
+![Titre avec icÃ´ne](/en/cont/pages/awsworkshop/images/frontmatter-icon.png)
 
 ### Ordonner les entrÃ©es dans le menu
 

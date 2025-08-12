@@ -10,9 +10,9 @@ pre : " <b> 5. </b> "
 
 ## 1. Objective
 Provide step-by-step guidance for deploying, operating, and troubleshooting the **Database Monitoring & Alerting Automation** system to ensure continuous monitoring, accurate alerting, and automated remediation.
-   ![RDS](/images/5.runbook/5.1/5.1.4.png)
+   ![RDS](/awsworkshop/images/5.runbook/5.1/5.1.4.png)
 
-   ![RDS](/images/5.runbook/5.1/5.1.5.png)
+   ![RDS](/awsworkshop/images/5.runbook/5.1/5.1.5.png)
 
 ## 2. Scope
 This runbook applies to all monitored database systems, including:
